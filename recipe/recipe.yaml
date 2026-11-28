@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "10.0.0"
+  version: "10.0.1"
   python_check_max: "3.15"
   summary: Utils for streaming large files (S3, HDFS, GCS, SFTP, Azure Blob Storage, gzip, bz2, zst...)
   cov_fail_under: "84"
@@ -26,10 +26,10 @@ recipe:
 source:
   - target_directory: dist
     url: https://files.pythonhosted.org/packages/source/s/smart_open/smart_open-${{ version }}.tar.gz
-    sha256: 1a543272c61395ccb9a731b9674a919b69de7de8a121274a6f65b2e8f69bd3a2
+    sha256: 4fb97bb0428672e549698fa2613ef53a06278ae36615abe56a85a61005b04a1d
   - target_directory: src
     url: https://github.com/RaRe-Technologies/smart_open/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: bac28f508d4889f36c38f0aee9c0a2fe21c372fd6c2bbe87ae453c2e3f4f6cf3
+    sha256: effffe318eb0291cca51838112aa42fb21dc77a4e496fbe64146ed1b2ade55a4
 
 build:
   number: 0
